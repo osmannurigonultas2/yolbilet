@@ -4,6 +4,12 @@
 - Uygulama markası **YolBilet**, aktif MySQL veritabanı adı **`otobus_bilet`** olarak tekilleştirildi.
 - Eski `yolbilet` veritabanı kaldırılıp 11 tabloluk InnoDB/utf8mb4 şema `otobus_bilet` üzerinde kuruldu; `.env` dosyası `APP_STORAGE=mysql` moduna alındı.
 - JSON repository ve `database/json_seed.json` dosyaları alternatif demo modu olarak korundu.
+- `bin/import-json-to-mysql.php` ile mevcut kayıtlar aktarıldı (`50` alfabetik şehir, `8` güzergâh, `20` durak, `8` otobüs, `22` sefer, `4` sipariş/yolcu/bilet); tekrar çalıştırmada `0` mükerrer kayıt ve `0` sahipsiz bilet doğrulandı.
+- **Karşılaşılan hatalar ve 16 Aralık düzeltmeleri:**
+  - *MySQL 1298 saat dilimi hatası:* Yerel WampServer MySQL kurulumunda adlandırılmış `Europe/Istanbul` saat dilimi tablosu bulunmadığı için bağlantı hata verdi; MySQL oturumu `+03:00`, PHP tarafı `Europe/Istanbul` ayarlanarak çözüldü.
+  - *Sefer arama `b.layout` sütun hatası:* `PdoTripRepository` arama sorgusunda `layout` ve `seat_count` alanları `buses` yerine `bus_types` JOIN'i üzerinden okunacak şekilde düzeltildi (aynı eksikliğin `find()` metodunda kaldığı 23 Aralık denetiminde tespit edildi).
+  - *İlk PHPStan kurulumu ve 2 uyarı:* `composer install` ardından `Application::$root` kullanılmayan alan ve `CoreBusinessRulesTest` içindeki işlevsiz `assertTrue(true)` düzeltilerek PHPStan `0` hataya indirildi (`10 test / 27 assertion`).
+- **16 Aralık itibarıyla kalan işler:** Canlı SQL üzerinden uçtan uca bilet al/iptal, eşzamanlı koltuk kilidi testi, 50 kullanıcı yük testi ve ikinci tarayıcı testi o tarihte henüz yapılmamıştı (sonraki 23 Aralık ve 25–30 Aralık aşamalarında sırayla tamamlandı).
 
 ## 2. Kapsamlı Teknik Denetim ve Kök Neden Tespiti (23 Aralık 2026)
 Canlı MySQL ve tarayıcı denetiminde (`docs/proje-denetim-raporu.md`) şu kritik/yüksek sorunlar saptandı:

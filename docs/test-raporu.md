@@ -104,3 +104,13 @@ Canlı Apache + PHP 8.3 + MySQL 8.4 üzerinde hiçbir dosya veya veritabanı kay
 
 - **Toplam:** `950 / 950` içerik doğrulamalı başarı (`0` HTTP/PHP/MySQL hatası, 419–513 istek/sn).
 - **Karşılaşılan durumlar:** WampServer kapalıyken bağlantı reddi (`HTTP 000`) alındı; servis açıldıktan sonraki ilk soğuk `localhost` ısınma isteği 3,48 sn sürdü, ısınmış sunucuda 50 eşzamanlı yük altındaki tüm 950 istek 7,4–378,9 ms aralığında tamamlandı. Test yerel ağda (`127.0.0.1`) salt-okunur GET yükünü kapsar; yazma (eşzamanlı POST) yükü ayrı olarak `MysqlIntegrationTest` ve 2 oturumlu canlı 409 testiyle doğrulanmıştır.
+
+---
+
+## 7. Tarihsel Test İlerlemesi (16 Aralık → 30 Aralık 2026)
+
+| Dönem | Otomatik Test / Kalite | Canlı & Yük Doğrulaması | O Tarih İtibarıyla Henüz Yapılmayanlar |
+|---|---|---|---|
+| **16 Aralık 2026** | `10` birim testi / `27` assertion, PHPStan `0` hata | Ana sayfa ve SQL sefer araması `HTTP 200`, JSON→SQL aktarımında `0` mükerrer / `0` sahipsiz bilet | Canlı SQL bilet al/iptal, eşzamanlılık testi, 50 kullanıcı yük testi, çoklu tarayıcı |
+| **23 Aralık 2026** | `19` test / `106` assertion (`11` birim + `8` MySQL PDO entegrasyon), PHPStan `0`, PSR-12 `0` | 50 ileri tarihli sefer temiz kurulumu, 14 canlı HTTP/tarayıcı senaryosu, 2 oturumlu eşzamanlı `409` kilit testi, mobil `375px` | 50 kullanıcı yük testi (`NFR-01/02`), çoklu tarayıcı (`NFR-17`) |
+| **25–30 Aralık 2026** | Aynı `19` test / `106` assertion korundu | Gerçek satın alınan biletin `9/9` salt-okunur doğrulaması, 50 eşzamanlı kullanıcı yük testi (`950/950`, max `378,9 ms`) | Yalnız çoklu tarayıcı çapraz testi (`NFR-17`: Firefox, Edge, Safari) |

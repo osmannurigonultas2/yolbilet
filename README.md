@@ -93,3 +93,4 @@ php vendor/bin/phpunit --testsuite Integration
 - [docs/ai-gunlugu.md](docs/ai-gunlugu.md) — Yapay zekâ kullanım günlüğü
 - [docs/proje-denetim-raporu.md](docs/proje-denetim-raporu.md) — Kapsamlı teknik denetim ve düzeltme özeti
 - [docs/son-satin-alma-dogrulama.md](docs/son-satin-alma-dogrulama.md) — Canlı satın alınan biletin PNR, Biletlerim ve yönetici raporu doğrulaması
+- [docs/YolBilet-Sunum.pptx](docs/YolBilet-Sunum.pptx) — 13 slaytlık proje, veritabanı ve test sunumu

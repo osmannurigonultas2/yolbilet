@@ -7,7 +7,7 @@ Bu günlük, YolBilet geliştirme ve denetim sürecinde yapay zekâdan alınan �
 - **Değiştirilen:** Genel şablon servis sınıfları yerine SRS FR-01–FR-31 gereksinimlerine doğrudan bağlı `SeatInventoryService`, `SeatLockService`, `GenderRuleService` ve Strategy tabanlı `RefundPolicy` uyarlandı.
 
 ## 15–16 Aralık 2026 — MySQL `otobus_bilet` Geçişi
-- **Kabul edilen:** Veritabanı adının `otobus_bilet` olarak tekilleştirilmesi, PDO oturumunda `+03:00` saat dilimi kullanılması ve `database/seed.sql` içinde `INSERT IGNORE` + `CURRENT_DATE()` kullanılması kabul edildi.
+- **Kabul edilen:** Veritabanı adının `otobus_bilet` olarak tekilleştirilmesi, PDO oturumunda `+03:00` saat dilimi kullanılması ve `database/seed.sql` içinde `INSERT IGNORE` + `CURRENT_DATE()` kullanılması kabul edildi. Ayrıca `composer install` sonrası ilk PHPStan çıktısındaki iki uyarı (`Application::$root` kullanılmayan alan ve `CoreBusinessRulesTest` içindeki `assertTrue(true)`) ile sefer arama sorgusundaki ilk `b.layout` JOIN hatası giderildi.
 - **Değiştirilen:** Windows Türkçe karakterli klasör yolunda MySQL CLI `SOURCE` hatası nedeniyle içe aktarma PHP PDO / phpMyAdmin üzerinden yapıldı.
 
 ## 23 Aralık 2026 — Kapsamlı Teknik Denetim, Hata Düzeltme ve 50 Seferli Yeniden Yapılandırma
