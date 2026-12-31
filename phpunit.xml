@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit colors="true" cacheDirectory=".phpunit.cache">
+  <testsuites>
+    <testsuite name="Unit">
+      <file>tests/CoreBusinessRulesTest.php</file>
+    </testsuite>
+    <testsuite name="Integration">
+      <file>tests/MysqlIntegrationTest.php</file>
+    </testsuite>
+  </testsuites>
+</phpunit>

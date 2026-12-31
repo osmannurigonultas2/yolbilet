@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="csrf-token" content="<?= e(App\Core\Csrf::token()) ?>">
+  <title><?= e($title ?? 'YolBilet') ?> · YolBilet</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="<?= e(app_url('/assets/css/app.css')) ?>?v=<?= e((string)(@filemtime(dirname(__DIR__, 2) . '/public/assets/css/app.css') ?: '1')) ?>" rel="stylesheet">
+</head>
+<body>
+<header class="site-header"><nav class="container navbar navbar-expand-lg px-0"><a class="navbar-brand fw-bold" href="<?= e(app_url('/')) ?>">Yol<span>Bilet</span></a><button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Menüyü aç"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="mainNav"><div class="navbar-nav ms-auto align-items-lg-center gap-lg-3"><div class="nav-item dropdown"><button class="nav-link dropdown-toggle btn btn-link" data-bs-toggle="dropdown" aria-expanded="false">Bilet işlemleri</button><ul class="dropdown-menu dropdown-menu-end"><li><a class="dropdown-item" href="<?= e(app_url('/tickets/lookup')) ?>">Bilet sorgula</a></li><?php if (App\Core\Session::user()): ?><li><a class="dropdown-item" href="<?= e(app_url('/tickets/mine')) ?>">Biletlerim</a></li><?php endif ?></ul></div><?php if (App\Core\Session::user()): ?><span class="nav-link text-secondary"><?= e(App\Core\Session::user()['name']) ?></span><?php if (App\Core\Session::user()['role'] === 'admin'): ?><a class="nav-link" href="<?= e(app_url('/admin')) ?>">Yönetim</a><?php endif ?><form method="post" action="<?= e(app_url('/logout')) ?>"><input type="hidden" name="_csrf" value="<?= e(App\Core\Csrf::token()) ?>"><button class="btn btn-sm btn-outline-secondary">Çıkış</button></form><?php else: ?><a class="nav-link" href="<?= e(app_url('/login')) ?>">Giriş</a><a class="btn btn-sm btn-primary" href="<?= e(app_url('/register')) ?>">Hesap oluştur</a><?php endif ?></div></div></nav></header>
+<main class="container py-4 py-lg-5"><?php if ($notice = App\Core\Session::flash('notice')): ?><div class="alert alert-success" role="status"><?= e($notice) ?></div><?php endif ?><?php if ($flashError = App\Core\Session::flash('error')): ?><div class="alert alert-danger" role="alert"><?= e($flashError) ?></div><?php endif ?><?= $content ?></main>
+<footer class="container site-footer"><span>YolBilet · Güvenli ve kolay yolculuk</span><a href="<?= e(app_url('/tickets/lookup')) ?>">PNR ile bilet sorgula</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="<?= e(app_url('/assets/js/app.js')) ?>?v=<?= e((string)(@filemtime(dirname(__DIR__, 2) . '/public/assets/js/app.js') ?: '1')) ?>" defer></script>
+</body></html>

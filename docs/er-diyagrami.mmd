@@ -1,0 +1,107 @@
+erDiagram
+    users {
+        BIGINT id PK
+        VARCHAR full_name
+        VARCHAR email UK
+        VARCHAR password_hash
+        ENUM role "passenger|admin"
+        DATETIME created_at
+    }
+
+    orders {
+        BIGINT id PK
+        BIGINT user_id FK "NULLABLE, ON DELETE SET NULL"
+        DATETIME created_at
+        ENUM payment_status "simulated|refunded"
+        INT total_kurus
+        CHAR card_last4
+    }
+
+    passengers {
+        BIGINT id PK
+        CHAR identity_number "IDX (11 hane)"
+        VARCHAR full_name
+        ENUM gender "female|male|other"
+    }
+
+    tickets {
+        BIGINT id PK
+        CHAR pnr UK "8 karakter"
+        BIGINT order_id FK
+        BIGINT trip_id FK
+        BIGINT passenger_id FK
+        SMALLINT seat_number "CHECK > 0"
+        SMALLINT from_stop "stop_order"
+        SMALLINT to_stop "CHECK from_stop < to_stop"
+        INT fare_kurus
+        ENUM status "active|cancelled"
+        INT refund_kurus
+        DATETIME sold_at
+    }
+
+    seat_locks {
+        BIGINT id PK
+        BIGINT trip_id FK "ON DELETE CASCADE"
+        SMALLINT seat_number "CHECK > 0"
+        VARCHAR session_id
+        SMALLINT from_stop "stop_order"
+        SMALLINT to_stop "CHECK from_stop < to_stop"
+        DATETIME expires_at
+    }
+
+    trips {
+        BIGINT id PK
+        SMALLINT route_id FK
+        BIGINT bus_id FK
+        DATETIME departure_at
+        DATETIME arrival_at "CHECK > departure_at"
+        INT fare_kurus "CHECK > 0"
+        ENUM status "active|cancelled|completed"
+        DATETIME created_at
+    }
+
+    bus_types {
+        SMALLINT id PK
+        VARCHAR name UK
+        ENUM layout "2+1|2+2"
+        SMALLINT seat_count "CHECK > 0"
+        JSON seat_map_json
+    }
+
+    buses {
+        BIGINT id PK
+        SMALLINT bus_type_id FK
+        VARCHAR plate UK
+        TINYINT is_active
+    }
+
+    routes {
+        SMALLINT id PK
+        VARCHAR name
+        TINYINT is_active
+    }
+
+    route_stops {
+        BIGINT id PK
+        SMALLINT route_id FK "UK(route_id,stop_order), UK(route_id,city_id)"
+        SMALLINT city_id FK
+        SMALLINT stop_order
+        INT departure_offset_minutes
+        INT segment_fare_kurus
+    }
+
+    cities {
+        SMALLINT id PK
+        VARCHAR name UK
+    }
+
+    users ||--o{ orders : "places (user_id)"
+    orders ||--|{ tickets : "contains (order_id)"
+    passengers ||--o{ tickets : "assigned (passenger_id)"
+    trips ||--o{ tickets : "issues (trip_id)"
+    trips ||--o{ seat_locks : "holds (trip_id)"
+    routes ||--o{ trips : "schedules (route_id)"
+    buses ||--o{ trips : "operates (bus_id)"
+    bus_types ||--o{ buses : "defines (bus_type_id)"
+    routes ||--|{ route_stops : "has stops (route_id)"
+    cities ||--o{ route_stops : "located at (city_id)"

@@ -1,0 +1,1 @@
+<section class="narrow card-surface text-center py-5"><div class="eyebrow">Bilet durumu</div><h1 class="h3 fw-bold mt-2">Bilet iptal edildi</h1><p class="text-secondary">PNR <?= e($ticket['pnr']) ?> için hesaplanan iade: <strong><?= money($refund_kurus) ?></strong></p><a class="btn btn-primary" href="<?= e(app_url('/tickets/lookup')) ?>">Bilet işlemlerine dön</a></section>

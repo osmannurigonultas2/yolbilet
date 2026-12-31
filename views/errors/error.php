@@ -1,0 +1,2 @@
+<section class="narrow card-surface text-center py-5"><div class="eyebrow">İşlem durumu</div><h1 class="h3 mt-2"><?= e($title) ?></h1><p class="text-secondary mb-4"><?= e($message) ?></p><div class="d-flex justify-content-center flex-wrap gap-2"><a href="<?= e(app_url('/')) ?>" class="btn btn-primary">Ana sayfaya dön</a><?php if ($seatUrl = app_return_seat_url()): ?><a href="<?= e($seatUrl) ?>" class="btn btn-outline-primary">Koltuk seçimine dön</a><?php endif ?></div></section>
+

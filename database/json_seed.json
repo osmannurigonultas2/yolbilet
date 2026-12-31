@@ -1,0 +1,556 @@
+{
+  "cities": [
+    {
+      "id": 1,
+      "name": "İstanbul"
+    },
+    {
+      "id": 2,
+      "name": "Ankara"
+    },
+    {
+      "id": 3,
+      "name": "Sivas"
+    },
+    {
+      "id": 4,
+      "name": "İzmir"
+    },
+    {
+      "id": 5,
+      "name": "Bursa"
+    },
+    {
+      "id": 6,
+      "name": "Antalya"
+    },
+    {
+      "id": 7,
+      "name": "Eskişehir"
+    },
+    {
+      "id": 8,
+      "name": "Konya"
+    },
+    {
+      "id": 9.0,
+      "name": "Adana"
+    },
+    {
+      "id": 10.0,
+      "name": "Şanlıurfa"
+    },
+    {
+      "id": 11.0,
+      "name": "Gaziantep"
+    },
+    {
+      "id": 12.0,
+      "name": "Kocaeli"
+    },
+    {
+      "id": 13.0,
+      "name": "Mersin"
+    },
+    {
+      "id": 14.0,
+      "name": "Diyarbakır"
+    },
+    {
+      "id": 15.0,
+      "name": "Hatay"
+    },
+    {
+      "id": 16.0,
+      "name": "Manisa"
+    },
+    {
+      "id": 17.0,
+      "name": "Kayseri"
+    },
+    {
+      "id": 18.0,
+      "name": "Samsun"
+    },
+    {
+      "id": 19.0,
+      "name": "Balıkesir"
+    },
+    {
+      "id": 20.0,
+      "name": "Tekirdağ"
+    },
+    {
+      "id": 21.0,
+      "name": "Aydın"
+    },
+    {
+      "id": 22.0,
+      "name": "Kahramanmaraş"
+    },
+    {
+      "id": 23.0,
+      "name": "Sakarya"
+    },
+    {
+      "id": 24.0,
+      "name": "Van"
+    },
+    {
+      "id": 25.0,
+      "name": "Muğla"
+    },
+    {
+      "id": 26.0,
+      "name": "Denizli"
+    },
+    {
+      "id": 27.0,
+      "name": "Mardin"
+    },
+    {
+      "id": 28.0,
+      "name": "Trabzon"
+    },
+    {
+      "id": 29.0,
+      "name": "Ordu"
+    },
+    {
+      "id": 30.0,
+      "name": "Malatya"
+    },
+    {
+      "id": 31.0,
+      "name": "Afyonkarahisar"
+    },
+    {
+      "id": 32.0,
+      "name": "Erzurum"
+    },
+    {
+      "id": 33.0,
+      "name": "Batman"
+    },
+    {
+      "id": 34.0,
+      "name": "Adıyaman"
+    },
+    {
+      "id": 35.0,
+      "name": "Tokat"
+    },
+    {
+      "id": 36.0,
+      "name": "Elazığ"
+    },
+    {
+      "id": 37.0,
+      "name": "Zonguldak"
+    },
+    {
+      "id": 38.0,
+      "name": "Çanakkale"
+    },
+    {
+      "id": 39.0,
+      "name": "Şırnak"
+    },
+    {
+      "id": 40.0,
+      "name": "Kütahya"
+    },
+    {
+      "id": 41.0,
+      "name": "Osmaniye"
+    },
+    {
+      "id": 42.0,
+      "name": "Çorum"
+    },
+    {
+      "id": 43.0,
+      "name": "Ağrı"
+    },
+    {
+      "id": 44.0,
+      "name": "Giresun"
+    },
+    {
+      "id": 45.0,
+      "name": "Isparta"
+    },
+    {
+      "id": 46.0,
+      "name": "Aksaray"
+    },
+    {
+      "id": 47.0,
+      "name": "Edirne"
+    },
+    {
+      "id": 48.0,
+      "name": "Düzce"
+    },
+    {
+      "id": 49.0,
+      "name": "Yozgat"
+    },
+    {
+      "id": 50.0,
+      "name": "Muş"
+    }
+  ],
+  "routes": [
+    {
+      "id": 1,
+      "name": "İstanbul – Ankara – Sivas",
+      "stops": [
+        {
+          "city_id": 1,
+          "city": "İstanbul",
+          "order": 0,
+          "fare_kurus": 90000
+        },
+        {
+          "city_id": 2,
+          "city": "Ankara",
+          "order": 1,
+          "fare_kurus": 50000
+        },
+        {
+          "city_id": 3,
+          "city": "Sivas",
+          "order": 2,
+          "fare_kurus": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "İstanbul – Bursa",
+      "stops": [
+        {
+          "city_id": 1,
+          "city": "İstanbul",
+          "order": 0,
+          "fare_kurus": 30000
+        },
+        {
+          "city_id": 5,
+          "city": "Bursa",
+          "order": 1,
+          "fare_kurus": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Ankara – Konya – Antalya",
+      "stops": [
+        {
+          "city_id": 2,
+          "city": "Ankara",
+          "order": 0,
+          "fare_kurus": 45000
+        },
+        {
+          "city_id": 8,
+          "city": "Konya",
+          "order": 1,
+          "fare_kurus": 55000
+        },
+        {
+          "city_id": 6,
+          "city": "Antalya",
+          "order": 2,
+          "fare_kurus": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "İzmir – Eskişehir – Ankara",
+      "stops": [
+        {
+          "city_id": 4,
+          "city": "İzmir",
+          "order": 0,
+          "fare_kurus": 65000
+        },
+        {
+          "city_id": 7,
+          "city": "Eskişehir",
+          "order": 1,
+          "fare_kurus": 35000
+        },
+        {
+          "city_id": 2,
+          "city": "Ankara",
+          "order": 2,
+          "fare_kurus": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Bursa – Ankara",
+      "stops": [
+        {
+          "city_id": 5,
+          "city": "Bursa",
+          "order": 0,
+          "fare_kurus": 55000
+        },
+        {
+          "city_id": 2,
+          "city": "Ankara",
+          "order": 1,
+          "fare_kurus": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Sivas – Ankara",
+      "stops": [
+        {
+          "city_id": 3,
+          "city": "Sivas",
+          "order": 0,
+          "fare_kurus": 50000
+        },
+        {
+          "city_id": 2,
+          "city": "Ankara",
+          "order": 1,
+          "fare_kurus": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Antalya – İzmir",
+      "stops": [
+        {
+          "city_id": 6,
+          "city": "Antalya",
+          "order": 0,
+          "fare_kurus": 70000
+        },
+        {
+          "city_id": 4,
+          "city": "İzmir",
+          "order": 1,
+          "fare_kurus": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "İstanbul – Eskişehir – İzmir",
+      "stops": [
+        {
+          "city_id": 1,
+          "city": "İstanbul",
+          "order": 0,
+          "fare_kurus": 60000
+        },
+        {
+          "city_id": 7,
+          "city": "Eskişehir",
+          "order": 1,
+          "fare_kurus": 45000
+        },
+        {
+          "city_id": 4,
+          "city": "İzmir",
+          "order": 2,
+          "fare_kurus": 0
+        }
+      ]
+    }
+  ],
+  "buses": [
+    {
+      "id": 1,
+      "plate": "34 ABC 123",
+      "layout": "2+1",
+      "seat_count": 27
+    },
+    {
+      "id": 2,
+      "plate": "06 DEF 456",
+      "layout": "2+2",
+      "seat_count": 40
+    }
+  ],
+  "trips": [
+    {
+      "id": 1,
+      "route_id": 1,
+      "route_name": "İstanbul – Ankara – Sivas",
+      "from_city_id": 1,
+      "to_city_id": 3,
+      "from_city": "İstanbul",
+      "to_city": "Sivas",
+      "from_order": 0,
+      "to_order": 2,
+      "departure_at": "2026-12-02 21:00:00",
+      "arrival_at": "2026-12-03 08:00:00",
+      "fare_kurus": 140000,
+      "layout": "2+1",
+      "seat_count": 27,
+      "bus_plate": "34 ABC 123"
+    },
+    {
+      "id": 2,
+      "route_id": 1,
+      "route_name": "İstanbul – Ankara – Sivas",
+      "from_city_id": 1,
+      "to_city_id": 3,
+      "from_city": "İstanbul",
+      "to_city": "Sivas",
+      "from_order": 0,
+      "to_order": 2,
+      "departure_at": "2026-12-03 21:00:00",
+      "arrival_at": "2026-12-04 08:00:00",
+      "fare_kurus": 140000,
+      "layout": "2+2",
+      "seat_count": 40,
+      "bus_plate": "06 DEF 456"
+    },
+    {
+      "id": 3,
+      "route_id": 3,
+      "route_name": "Ankara – Konya – Antalya",
+      "from_city_id": 2,
+      "to_city_id": 6,
+      "from_city": "Ankara",
+      "to_city": "Antalya",
+      "from_order": 0,
+      "to_order": 2,
+      "departure_at": "2026-12-04 22:00:00",
+      "arrival_at": "2026-12-05 08:00:00",
+      "fare_kurus": 100000,
+      "layout": "2+1",
+      "seat_count": 27,
+      "bus_plate": "06 GHI 789"
+    },
+    {
+      "id": 4,
+      "route_id": 4,
+      "route_name": "İzmir – Eskişehir – Ankara",
+      "from_city_id": 4,
+      "to_city_id": 2,
+      "from_city": "İzmir",
+      "to_city": "Ankara",
+      "from_order": 0,
+      "to_order": 2,
+      "departure_at": "2026-12-05 20:00:00",
+      "arrival_at": "2026-12-06 07:00:00",
+      "fare_kurus": 100000,
+      "layout": "2+2",
+      "seat_count": 40,
+      "bus_plate": "35 JKL 012"
+    },
+    {
+      "id": 5,
+      "route_id": 2,
+      "route_name": "İstanbul – Bursa",
+      "from_city_id": 1,
+      "to_city_id": 5,
+      "from_city": "İstanbul",
+      "to_city": "Bursa",
+      "from_order": 0,
+      "to_order": 1,
+      "departure_at": "2026-12-06 09:00:00",
+      "arrival_at": "2026-12-06 13:00:00",
+      "fare_kurus": 30000,
+      "layout": "2+1",
+      "seat_count": 27,
+      "bus_plate": "16 MNO 345"
+    },
+    {
+      "id": 6,
+      "route_id": 8,
+      "route_name": "İstanbul – Eskişehir – İzmir",
+      "from_city_id": 1,
+      "to_city_id": 4,
+      "from_city": "İstanbul",
+      "to_city": "İzmir",
+      "from_order": 0,
+      "to_order": 2,
+      "departure_at": "2026-12-07 19:00:00",
+      "arrival_at": "2026-12-08 06:00:00",
+      "fare_kurus": 105000,
+      "layout": "2+2",
+      "seat_count": 40,
+      "bus_plate": "34 PQR 678"
+    },
+    {
+      "id": 7,
+      "route_id": 5,
+      "route_name": "Bursa – Ankara",
+      "from_city_id": 5,
+      "to_city_id": 2,
+      "from_order": 0,
+      "to_order": 1,
+      "departure_at": "2026-12-08 08:00:00",
+      "arrival_at": "2026-12-08 14:00:00",
+      "fare_kurus": 55000,
+      "layout": "2+1",
+      "seat_count": 27,
+      "bus_plate": "16 STU 901"
+    },
+    {
+      "id": 8,
+      "route_id": 7,
+      "route_name": "Antalya – İzmir",
+      "from_city_id": 6,
+      "to_city_id": 4,
+      "from_order": 0,
+      "to_order": 1,
+      "departure_at": "2026-12-09 21:00:00",
+      "arrival_at": "2026-12-10 08:00:00",
+      "fare_kurus": 70000,
+      "layout": "2+2",
+      "seat_count": 40,
+      "bus_plate": "07 VWX 234"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Sistem Yöneticisi",
+      "email": "admin@otobus.test",
+      "password_hash": "$2y$10$GLB0vI7E3bTmDJPtA3nhluHkikuXe5piFOm39qrNQgEfekwk23y0e",
+      "role": "admin"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "user_id": null,
+      "total_kurus": 90000,
+      "card_last4": "4242"
+    }
+  ],
+  "tickets": [
+    {
+      "id": 1,
+      "pnr": "DEMO2026",
+      "order_id": 1,
+      "trip_id": 1,
+      "seat_number": 5,
+      "from_stop": 0,
+      "to_stop": 1,
+      "fare_kurus": 90000,
+      "identity_number": "10000000146",
+      "full_name": "Demo Yolcu",
+      "gender": "female",
+      "status": "active"
+    }
+  ],
+  "seat_locks": []
+}

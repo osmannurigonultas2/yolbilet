@@ -1,0 +1,8 @@
+/vendor/
+/.env
+/storage/*.json
+/storage/sessions/
+/var/
+/.phpunit.cache/
+/.php-cs-fixer.cache
+/.codex-build/
