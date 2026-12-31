@@ -83,7 +83,6 @@ php vendor/bin/phpunit --testsuite Integration
 
 ## Dokümantasyon
 
-- [docs/README.md](docs/README.md) — Ayrıntılı kurulum ve ortam notları
 - [docs/srs.md](docs/srs.md) ve [docs/srs-kaynak.pdf](docs/srs-kaynak.pdf) — Yazılım gereksinimleri (FR-01–FR-31, NFR-01–NFR-18)
 - [docs/tasarim.md](docs/tasarim.md) — Mimari, tasarım desenleri ve güncel ER diyagramı ([docs/er-diyagrami.mmd](docs/er-diyagrami.mmd), [docs/er_diyagrami.png](docs/er_diyagrami.png))
 - [docs/izlenebilirlik.md](docs/izlenebilirlik.md) — Gereksinim–test izlenebilirlik matrisi

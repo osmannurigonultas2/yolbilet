@@ -33,7 +33,7 @@ Uygulama harici PHP framework kullanmadan 6 sorumluluk katmanına ayrılmıştı
 
 Veritabanı adı `otobus_bilet` olup 11 InnoDB/utf8mb4 tablodan oluşur. Kesin kaynak dosyalar `database/schema.sql`, `database/migrations/001_initial_schema.sql` ve `database/migrations/002_constraints_and_indexes.sql` dosyalarıdır.
 
-- **Görsel ER Diyagramı:** [er_diyagrami.png](er_diyagrami.png) ([er_diyagrami.jpeg](er_diyagrami.jpeg))
+- **Görsel ER Diyagramı:** [er_diyagrami.png](er_diyagrami.png)
 - **Düzenlenebilir Mermaid Kaynağı:** [er-diyagrami.mmd](er-diyagrami.mmd)
 
 ```mermaid
